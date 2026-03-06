@@ -1,0 +1,18 @@
+Here’s a concise, well-structured set of notes on Python and Machine Learning that you can use for study or quick reference.
+
+1. Python Basics for Machine Learning
+Python is widely used in ML because of its simplicity, readability, and rich ecosystem of libraries.
+
+Core Python Concepts
+Data Types: int, float, str, bool, list, tuple, dict, set
+Control Flow: if, elif, else, for, while, break, continue
+Functions: Defined using def, can have default and keyword arguments
+Modules & Packages: import module_name, from module import function
+File Handling: open(), read(), write(), with statement
+Error Handling: try, except, finally, raise
+Popular Libraries for ML
+NumPy → Numerical computing, arrays, linear algebra
+Pandas → Data manipulation, DataFrames
+Matplotlib / Seaborn → Data visualization
+Scikit-learn → ML algorithms and preprocessing
+TensorFlow / PyTorch → Deep learning frameworks

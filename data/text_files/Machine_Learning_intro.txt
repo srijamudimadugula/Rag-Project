@@ -1,0 +1,63 @@
+2. Machine Learning Overview
+Machine Learning (ML) is about building systems that learn from data without being explicitly programmed.
+
+Types of Machine Learning
+Supervised Learning
+Data has input (X) and output (y) labels
+Algorithms: Linear Regression, Logistic Regression, Decision Trees, Random Forest, SVM, k-NN
+Unsupervised Learning
+Data has no labels, model finds patterns
+Algorithms: K-Means, Hierarchical Clustering, PCA
+Reinforcement Learning
+Agent learns by interacting with an environment and receiving rewards
+3. ML Workflow
+Data Collection → Gather datasets (CSV, APIs, databases)
+Data Preprocessing
+Handle missing values
+Encode categorical variables
+Normalize/standardize features
+Train-Test Split → Usually 70-80% training, 20-30% testing
+Model Selection → Choose algorithm based on problem type
+Training → Fit model to training data
+Evaluation → Use metrics like accuracy, precision, recall, F1-score, RMSE
+Hyperparameter Tuning → Grid Search, Random Search
+Deployment → Save model (joblib, pickle) and integrate into applications
+4. Common ML Metrics
+Classification: Accuracy, Precision, Recall, F1-score, ROC-AUC
+Regression: Mean Squared Error (MSE), Root Mean Squared Error (RMSE), R² score
+5. Example: Simple Linear Regression in Python
+Python
+
+Copy code
+import pandas as pd
+from sklearn.model_selection import train_test_split
+from sklearn.linear_model import LinearRegression
+from sklearn.metrics import mean_squared_error
+
+# Sample dataset
+data = pd.DataFrame({
+    'X': [1, 2, 3, 4, 5],
+    'y': [2, 4, 5, 4, 5]
+})
+
+# Split data
+X_train, X_test, y_train, y_test = train_test_split(
+    data[['X']], data['y'], test_size=0.2, random_state=42
+)
+
+# Train model
+model = LinearRegression()
+model.fit(X_train, y_train)
+
+# Predict
+y_pred = model.predict(X_test)
+
+# Evaluate
+print("Predictions:", y_pred)
+print("RMSE:", mean_squared_error(y_test, y_pred, squared=False))
+6. Tips for Learning ML with Python
+Start with small datasets (Iris, Titanic, Boston Housing)
+Practice data cleaning and feature engineering
+Learn visualization to understand data patterns
+Experiment with different algorithms
+Use Jupyter Notebook for interactive coding
