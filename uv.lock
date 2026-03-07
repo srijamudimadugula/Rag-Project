@@ -2264,19 +2264,23 @@ dependencies = [
     { name = "langchain-core" },
     { name = "pymupdf" },
     { name = "pypdf" },
+    { name = "scipy" },
     { name = "sentence-transformers" },
+    { name = "torch" },
 ]
 
 [package.metadata]
 requires-dist = [
-    { name = "chromadb", specifier = ">=1.5.2" },
-    { name = "faiss-cpu", specifier = ">=1.13.2" },
+    { name = "chromadb" },
+    { name = "faiss-cpu" },
     { name = "langchain", specifier = ">=1.2.10" },
     { name = "langchain-community", specifier = ">=0.4.1" },
     { name = "langchain-core", specifier = ">=1.2.16" },
     { name = "pymupdf", specifier = ">=1.27.1" },
     { name = "pypdf", specifier = ">=6.7.5" },
+    { name = "scipy" },
     { name = "sentence-transformers", specifier = ">=5.2.3" },
+    { name = "torch" },
 ]
 
 [[package]]
